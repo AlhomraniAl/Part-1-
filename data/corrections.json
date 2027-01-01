@@ -1,0 +1,1026 @@
+[
+[
+"neuro-3",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-15",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-34",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-88",
+[
+{
+"t": "text",
+"w": "The explanation names the right drug but the wrong letter. Magnesium sulfate is option C."
+}
+]
+],
+[
+"neuro-143",
+[
+{
+"t": "conflict",
+"w": "Agitation counts as altered mental status in the PECARN rule, where CT is recommended. Psychiatry question 95 is keyed to CT for a similar case. Later PECARN data found a low risk when it is the only sign, so observation and CT are both accepted."
+}
+]
+],
+[
+"neuro-170",
+[
+{
+"t": "key",
+"w": "The file marks C, but the wording of its answer matches option D. Graded as D."
+}
+]
+],
+[
+"neuro-189",
+[
+{
+"t": "key",
+"w": "The file marks A (streptococcal). A week of headache with CD4 60, opening pressure of 300, low glucose and only mildly raised protein is cryptococcal meningitis, and the same case in Neurology question 183 is keyed Cryptococcus.",
+"f": [
+"A",
+"C"
+]
+}
+]
+],
+[
+"neuro-200",
+[
+{
+"t": "key",
+"w": "The file marks C (discharge). Agitation counts as altered mental status in the PECARN rule, which puts him in the group where CT is recommended. Later PECARN data found a low risk when agitation is the only sign, so observation is also accepted.",
+"f": [
+"C",
+"A"
+]
+}
+]
+],
+[
+"neuro-218",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-230",
+[
+{
+"t": "key",
+"w": "This option was missing from the list in the file and is restored from the answer line."
+}
+]
+],
+[
+"neuro-276",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"neuro-279",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"neuro-299",
+[
+{
+"t": "conflict",
+"w": "Gastroenterology question 109 and Urology question 77 have the same case keyed to low urine output. A systolic of 70 and low urine output are both signs of shock, so both are accepted."
+}
+]
+],
+[
+"neuro-312",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"neuro-329",
+[
+{
+"t": "key",
+"w": "The file marks B, but the wording of its answer matches option A. Graded as A."
+}
+]
+],
+[
+"neuro-381",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-402",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-408",
+[
+{
+"t": "key",
+"w": "The file writes “LP” without a letter. That is option B, and the explanation supports it.",
+"f": [
+"",
+"B"
+]
+}
+]
+],
+[
+"neuro-411",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"neuro-435",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"trauma-7",
+[
+{
+"t": "key",
+"w": "The file marks C (peritoneal lavage), which follows an older textbook edition. Its explanation states that lavage is obsolete here and that the correct step is emergency laparotomy.",
+"f": [
+"C",
+"D"
+]
+}
+]
+],
+[
+"trauma-18",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"trauma-31",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"trauma-55",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"trauma-62",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"trauma-63",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option D. Graded as D."
+}
+]
+],
+[
+"trauma-64",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"trauma-66",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"trauma-67",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+},
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"trauma-228",
+[
+{
+"t": "conflict",
+"w": "The bank answers this case both ways, and published thresholds differ on a value of exactly 0.9: some sources image at 0.9 or below, others only below 0.9. Both observation and CT angiography are accepted. Below 0.9, or with soft signs, image."
+}
+]
+],
+[
+"trauma-409",
+[
+{
+"t": "key",
+"w": "The file marks A (cricothyrotomy), but its own explanation argues for C: an intubating laryngeal mask is the immediate step to restore oxygenation after repeated failed attempts. Go to cricothyrotomy at once if it does not oxygenate the patient.",
+"f": [
+"A",
+"C"
+]
+}
+]
+],
+[
+"trauma-501",
+[
+{
+"t": "key",
+"w": "The file marks E, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"trauma-530",
+[
+{
+"t": "conflict",
+"w": "Urology question 73 treats under implied consent, because its fracture is displaced and needs reduction. The difference is urgency: a stable fracture gets pain relief and a splint while you keep calling the parents."
+}
+]
+],
+[
+"trauma-571",
+[
+{
+"t": "key",
+"w": "The file marks B because it treats a fetal heart rate of 110 as borderline bradycardia. The normal baseline is 110 to 160 (NICHD), so this trace is normal and the next step is the standard 4 hours of monitoring. Inform obstetrics as routine.",
+"f": [
+"B",
+"A"
+]
+}
+]
+],
+[
+"trauma-578",
+[
+{
+"t": "key",
+"w": "The file marks A because it treats a fetal heart rate of 110 as borderline bradycardia. The normal baseline is 110 to 160 (NICHD). OB/GYN question 65 has the same case keyed to 4 hours of monitoring.",
+"f": [
+"A",
+"B"
+]
+}
+]
+],
+[
+"cardio-78",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. The Wells score is 4.5. That is moderate risk on the three-tier scale, where D-dimer comes first, and “PE likely” on the two-tier scale, where CT angiography comes first. Both are accepted."
+}
+]
+],
+[
+"cardio-146",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. The Wells score is 4.5. That is moderate risk on the three-tier scale, where D-dimer comes first, and “PE likely” on the two-tier scale, where CT angiography comes first. Both are accepted."
+}
+]
+],
+[
+"cardio-185",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. The 2018 ACC/AHA/HRS guideline calls atropine reasonable when sinus bradycardia causes symptoms, and monitoring is reasonable when perfusion is adequate. Both answers are accepted."
+}
+]
+],
+[
+"cardio-207",
+[
+{
+"t": "text",
+"w": "The options in the file belong to a question about decontamination and do not fit this one, so it is not scored. The diagnosis is digoxin toxicity, as in Cardiovascular question 171.",
+"f": [
+"A",
+""
+]
+}
+]
+],
+[
+"cardio-317",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"cardio-326",
+[
+{
+"t": "text",
+"w": "The explanation describes low-molecular-weight heparin and a 45 mg dose, which contradicts the key. The patient is on heparin with a last dose 4 hours ago. Unfractionated heparin has a half-life of about 60 to 90 minutes, so little or none remains. Pulmonary question 109 asks the same thing and is keyed 4.5 mg, so that answer is accepted too."
+},
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"cardio-328",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"endo-36",
+[
+{
+"t": "update",
+"w": "Current consensus (2024) adds dextrose when glucose falls below 250 mg/dL in both DKA and HHS, in place of the older 200 and 300 cutoffs below."
+}
+]
+],
+[
+"endo-43",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option D. Graded as D."
+}
+]
+],
+[
+"endo-61",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"enviro-54",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. No chest film is given. Without a confirmed pneumothorax, oxygen and observation come first; once one is confirmed in a patient with lung disease, a chest tube is right. Both answers are accepted."
+}
+]
+],
+[
+"ent-21",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"ent-67",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"ent-120",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"ent-124",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option B. Graded as B."
+}
+]
+],
+[
+"derm-58",
+[
+{
+"t": "key",
+"w": "The file marks A, but its own explanation names doxycycline as the treatment. Graded as B."
+}
+]
+],
+[
+"derm-78",
+[
+{
+"t": "key",
+"w": "The file gives no key. The explanation supports urinalysis and urine culture.",
+"f": [
+"",
+"C"
+]
+}
+]
+],
+[
+"derm-84",
+[
+{
+"t": "key",
+"w": "The file gives no key. The explanation supports permethrin.",
+"f": [
+"",
+"C"
+]
+}
+]
+],
+[
+"heme-51",
+[
+{
+"t": "key",
+"w": "The question text was corrupted and the answer was written inside an option. Both are repaired.",
+"f": [
+"",
+"B"
+]
+}
+]
+],
+[
+"heme-52",
+[
+{
+"t": "key",
+"w": "The question text was incomplete and the answer was written inside an option. Both are repaired.",
+"f": [
+"",
+"B"
+]
+},
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"heme-102",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. No chest film is given. Without a confirmed pneumothorax, oxygen and observation come first; once one is confirmed in a patient with lung disease, a chest tube is right. Both answers are accepted."
+}
+]
+],
+[
+"id-66",
+[
+{
+"t": "key",
+"w": "The file marks A (TMP/SMX). Its own explanation calls this bacterial pneumonia, because the cough is productive, and recommends ceftriaxone with azithromycin.",
+"f": [
+"A",
+"C"
+]
+}
+]
+],
+[
+"id-74",
+[
+{
+"t": "key",
+"w": "The file marks A, but the wording of its answer matches option C. Graded as C."
+}
+]
+],
+[
+"id-78",
+[
+{
+"t": "key",
+"w": "The file marks C, but the wording of its answer matches option D. Graded as D."
+}
+]
+],
+[
+"id-83",
+[
+{
+"t": "key",
+"w": "The file marks E, but the wording of its answer matches option D. Graded as D."
+}
+]
+],
+[
+"id-106",
+[
+{
+"t": "key",
+"w": "The file marks A, but its own explanation supports C: primary TB infection is usually asymptomatic.",
+"f": [
+"A",
+"C"
+]
+}
+]
+],
+[
+"id-130",
+[
+{
+"t": "key",
+"w": "The file marks A (rabies vaccine), but its own explanation withholds rabies prophylaxis for a healthy cat that can be observed, and advises antibiotics and discharge.",
+"f": [
+"A",
+"C"
+]
+}
+]
+],
+[
+"id-174",
+[
+{
+"t": "key",
+"w": "The options in the file belong to another question. The explanation supplies the right ones, used here, with Staphylococcus aureus as the answer.",
+"f": [
+"D",
+"B"
+]
+}
+]
+],
+[
+"id-185",
+[
+{
+"t": "key",
+"w": "The file marks B (immune globulin), but its own explanation and CDC guidance say vaccine alone for healthy people aged 12 months to 40 years.",
+"f": [
+"B",
+"A"
+]
+}
+]
+],
+[
+"gi-101",
+[
+{
+"t": "update",
+"w": "The 2026 AHA/ASA guideline recommends a systolic target of 130 to 140 mm Hg within 30 to 60 minutes for most patients seen within 6 hours with a starting systolic of 140 to 220. The 140 to 180 range below is older."
+},
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"gi-141",
+[
+{
+"t": "key",
+"w": "This option was missing from the list in the file and is restored from the answer line."
+}
+]
+],
+[
+"lower-45",
+[
+{
+"t": "conflict",
+"w": "Trauma questions 285 and 299 have the same case keyed to chest and pelvis films. She is in shock, so the search for bleeding has priority, and realigning the limb takes seconds and should not delay it. Both are accepted."
+}
+]
+],
+[
+"lower-55",
+[
+{
+"t": "conflict",
+"w": "The bank answers this case both ways, and published thresholds differ on a value of exactly 0.9: some sources image at 0.9 or below, others only below 0.9. Both observation and CT angiography are accepted. Below 0.9, or with soft signs, image."
+}
+]
+],
+[
+"lower-56",
+[
+{
+"t": "conflict",
+"w": "The bank answers this case both ways, and published thresholds differ on a value of exactly 0.9: some sources image at 0.9 or below, others only below 0.9. Both observation and CT angiography are accepted. Below 0.9, or with soft signs, image."
+}
+]
+],
+[
+"psych-6",
+[
+{
+"t": "key",
+"w": "This option was missing from the list in the file and is restored from the answer line."
+}
+]
+],
+[
+"psych-95",
+[
+{
+"t": "conflict",
+"w": "Later PECARN data found a low risk when agitation is the only sign, so observation is accepted as well as CT."
+}
+]
+],
+[
+"ebm-19",
+[
+{
+"t": "text",
+"w": "The explanation below belongs to a different question, about visceral bias. For this one: exercise, forward-rotating schedules and a dark, quiet sleeping space all help with shift work. Sedatives are not a recommended strategy, so C is the exception."
+}
+]
+],
+[
+"pulm-92",
+[
+{
+"t": "conflict",
+"w": "Trauma question 159 has nearly the same case keyed to re-expansion pulmonary edema, and the file notes that recalls differ. Both are accepted. Check the tube and repeat the film at the bedside."
+}
+]
+],
+[
+"pulm-93",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. No chest film is given. Without a confirmed pneumothorax, oxygen and observation come first; once one is confirmed in a patient with lung disease, a chest tube is right. Both answers are accepted."
+}
+]
+],
+[
+"pulm-109",
+[
+{
+"t": "conflict",
+"w": "Cardiovascular question 326 asks the same thing and is keyed “No need”. About 4 hours after the last dose, very little unfractionated heparin remains, so both answers are accepted."
+},
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"pulm-127",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"resus-75",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"resus-77",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"resus-82",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways: atropine with etomidate in some copies, ketamine with rocuronium in others. Both avoid fentanyl and propofol, the real danger at a pressure of 80/70, so both are accepted. Correct the pressure and oxygen first and reduce the induction dose."
+}
+]
+],
+[
+"tox-1",
+[
+{
+"t": "key",
+"w": "The file gives no key, but the explanation states that C is correct.",
+"f": [
+"",
+"C"
+]
+}
+]
+],
+[
+"tox-84",
+[
+{
+"t": "text",
+"w": "The explanation opens by defending option A, which contradicts the key. Bicarbonate treats the sodium-channel toxicity, but stopping a seizure that persists after full-dose benzodiazepines needs a barbiturate, so the key (C, phenobarbital) stands. Neurology question 103 agrees."
+}
+]
+],
+[
+"uro-15",
+[
+{
+"t": "key",
+"w": "The file marks A (hemodialysis). Kidney function is normal and the phosphate is only mildly raised, so dialysis is not indicated. Endocrine question 113 has the same case keyed to an oral calcium phosphate binder.",
+"f": [
+"A",
+"C"
+]
+}
+]
+],
+[
+"uro-59",
+[
+{
+"t": "conflict",
+"w": "Cardiovascular question 427 has nearly the same case keyed to ultrasound. Bedside ultrasound first, then CT angiography if stable, is the usual order, so both are accepted."
+}
+]
+],
+[
+"uro-70",
+[
+{
+"t": "update",
+"w": "The 2026 AHA/ASA guideline recommends a systolic target of 130 to 140 mm Hg within 30 to 60 minutes for most patients seen within 6 hours with a starting systolic of 140 to 220. The 140 to 180 range below is older. It is still the best match among the options."
+},
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"ecg-2",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"ecg-6",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"ecg-15",
+[
+{
+"t": "key",
+"w": "The file gives no key. The explanation supports atropine 1 mg IV.",
+"f": [
+"",
+"A"
+]
+}
+]
+],
+[
+"ecg-16",
+[
+{
+"t": "conflict",
+"w": "The bank answers this same case both ways. The 2018 ACC/AHA/HRS guideline calls atropine reasonable when sinus bradycardia causes symptoms, and monitoring is reasonable when perfusion is adequate. Both answers are accepted."
+}
+]
+],
+[
+"peds-94",
+[
+{
+"t": "update",
+"w": "Since 2025 the American Heart Association advises cycles of 5 back blows then 5 abdominal thrusts for children and adults, starting with back blows. Infants get 5 back blows then 5 chest thrusts."
+}
+]
+],
+[
+"peds-125",
+[
+{
+"t": "key",
+"w": "The file marks A (dopamine), but its own explanation gives prostaglandin E1. That answer fits a 2-week-old, and the explanation notes that “2-year-old” in the question is an error.",
+"f": [
+"A",
+"B"
+]
+}
+]
+],
+[
+"peds-209",
+[
+{
+"t": "key",
+"w": "The file marks A (steroid), and its options are corrupted. The explanation rewrites them and makes permethrin the answer, so those options are used here.",
+"f": [
+"A",
+"B"
+]
+}
+]
+],
+[
+"peds-210",
+[
+{
+"t": "key",
+"w": "The options in the file belong to another question. The explanation supplies the right ones, used here, with scarlet fever as the answer."
+}
+]
+],
+[
+"peds-219",
+[
+{
+"t": "key",
+"w": "The file marks B, but the wording of its answer matches option E. Graded as E."
+}
+]
+],
+[
+"onc-17",
+[
+{
+"t": "update",
+"w": "Andexanet alfa, mentioned below, was withdrawn from the US market in December 2025 because of clotting risk. Use 4-factor PCC for apixaban and rivaroxaban reversal, and check what your hospital stocks."
+}
+]
+],
+[
+"onc-36",
+[
+{
+"t": "key",
+"w": "The file marks A (fluids). Confusion with bleeding in myeloma is hyperviscosity, and the specific treatment is plasmapheresis, as Hematology questions 73 and 87 say for the same case. Fluids are still the first supportive step.",
+"f": [
+"A",
+"B"
+]
+}
+]
+],
+[
+"obgyn-17",
+[
+{
+"t": "conflict",
+"w": "The ultrasound picture is missing here, and the file itself says the answer depends on it: A if molar, C if ectopic. OB/GYN question 14 shows the picture for the same case and it is a mole. The explanation below assumes an ectopic, so both answers are accepted."
+}
+]
+],
+[
+"obgyn-49",
+[
+{
+"t": "text",
+"w": "Key and explanation stress different steps. Call for help and stop the mother pushing at once. The first maneuver, done at the same time, is McRoberts (option C)."
+}
+]
+],
+[
+"obgyn-55",
+[
+{
+"t": "key",
+"w": "The file marks B with unrelated wording, but its explanation supports the corkscrew maneuver. Graded as A."
+}
+]
+],
+[
+"obgyn-93",
+[
+{
+"t": "key",
+"w": "The file gives the answer text without a letter. It matches option A, which is cut off in the file: epinephrine should be reserved for severely ill asthmatic patients.",
+"f": [
+"",
+"A"
+]
+}
+]
+],
+[
+"obgyn-111",
+[
+{
+"t": "key",
+"w": "The file gives no key and asks for a “comorbidity” while listing the disease. The explanation corrects the question to the most likely diagnosis.",
+"f": [
+"",
+"B"
+]
+}
+]
+]
+]
